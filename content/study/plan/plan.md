@@ -9,11 +9,13 @@ Written by a model for Adit (the laptop planner). Not Adit's words; only the box
 | deliverable | due | status | must left | start by | forecast | evidence |
 |---|---|---|---|---|---|---|
 | cact | 11-29 own | behind 3.5 h | 3.5 h | past | after 02-19 | 0 of 4 lines ticked · 4 estimates unconfirmed · late: Confirm the May scan rate (0.66 Hz used, axis m… 11-29; Contribution line on the page and on every post… 11-29; CACT page with the sweep reduced and the budget… 11-29 · missed: Chiller flow sweep; it settles the 0.066 K/W water-side question, and nothing goes on the page until measured (11-24) |
-| bme445 | 12-01 hard | behind 35.5 h | 4.0 h | past | 12-09 | 0 of 2 lines ticked · 2 estimates unconfirmed · late: BME445 own part of the group presentation, with… 11-30 · hard work due by 11-30 does not fit |
-| putnam | 12-07 hard | behind 35.5 h | 36.2 h | past | after 02-19 | first pass 0/5 · try 0/2 · stage≥2 0/5 · 2 calls unsettled · alg-polynomials stage 1, 0 of 13 proofs · nt-divisibility stage 1, 4 of 8 proofs · 0 of 4 lines ticked · 2 estimates unconfirmed · late: Putnam: the passages linked from the half paper… 12-01; Putnam calls typed into calls.md with the date … 12-07; settle the 2 open calls (Today lists them) 11-30; first pass alg-polynomials 11-22; first pass nt-congruence 11-22; putnam-polynomials and its Try list (6 left) 11-22; first pass an-limits-series 11-27; first pass an-integration 11-27; first pass ineq-convexity 11-27; putnam-sums-limits and its Try list (6 left) 11-27 · missed: Putnam timed half paper, then settle and score it (11-28); first pass alg-polynomials by 11-22; first pass nt-congruence by 11-22; try putnam-polynomials by 11-22; first pass an-limits-series by 11-27; first pass an-integration by 11-27; first pass ineq-convexity by 11-27; try putnam-sums-limits by 11-27 · hard work due by 12-07 does not fit |
+| mie312 | 11-30 hard | behind 1.0 h | 1.0 h | today | 12-09 | 0 of 1 lines ticked · late: MIE312 lab: my conclusion and abstract 11-30 · hard work due by 11-30 does not fit |
+| mie342 | 11-30 hard | behind 0.5 h | 0.2 h | today | 12-09 | 0 of 1 lines ticked · late: MIE342 lab: ask the labmate to cover it, one me… 11-30 · hard work due by 11-30 does not fit |
+| bme445 | 12-01 hard | behind 2.0 h | 2.0 h | today | 12-08 | 0 of 2 lines ticked · late: BME445 own part of the group presentation: read… 11-30 · hard work due by 11-30 does not fit |
+| putnam | 12-07 hard | behind 8.0 h | 8.5 h | past | after 02-19 | try 0/2 · 2 calls unsettled · alg-polynomials stage 1, 0 of 13 proofs · nt-divisibility stage 1, 4 of 8 proofs · 0 of 10 lines ticked · 1 estimate unconfirmed · late: Putnam calls typed into calls.md with the date … 12-07; settle the 2 open calls (Today lists them) 11-30; putnam-polynomials and its Try list (6 left) 12-03; putnam-sums-limits and its Try list (6 left) 12-03 · hard work due by 11-30 does not fit |
 | study | 12-07 own | behind 3.1 h | 3.1 h | past | after 02-19 | 0 of 6 lines ticked · 4 estimates unconfirmed · late: Notebook 0.15.0 on the iPad: the seven checks a… 11-20; Planner setup: confirm the ~…? estimates, the H… 11-21; Weekday minutes to 30 on the iPad (Settings, No… 11-21; 0.15.1 iPad checks (end of threads/S16.md): a f… 11-25; a private line 12-07; a private line 11-21 |
-| mie315 | 12-08 hard | behind 34.3 h | 9.5 h | past | 12-21 | 0 of 3 lines ticked · 2 estimates unconfirmed · late: MIE315 exit-interview prep: script aloud twice … 11-23; MIE315 consultant's report 12-08 · missed: MIE315 exit interview (11-23) · hard work due by 12-08 does not fit |
-| mie301 | 12-08 hard | behind 35.8 h | 11.0 h | 12-01 | 12-22 | 0 of 2 lines ticked · 2 estimates unconfirmed · late: MIE301 final report 12-04; MIE301 resume entry 12-08 · hard work due by 12-08 does not fit |
+| mie301 | 12-08 hard | behind 3.5 h | 3.5 h | 12-03 | 12-16 | 0 of 2 lines ticked · 1 estimate unconfirmed · late: MIE301 problem set, design project and final re… 12-04; MIE301 resume entry 12-08 |
+| mie315 | 12-08 hard | behind 6.0 h | 6.0 h | 12-07 | 12-15 | 1 of 2 lines ticked · 1 estimate unconfirmed · late: MIE315 consultant's report 12-08 |
 | asic | 12-21 own | behind 101.9 h | 101.9 h | past | after 02-19 | first pass 0/6 · katas 0/2 · 0 of 5 lines ticked · 5 estimates unconfirmed · late: Spec, ISA, Python reference model 12-12; RTL skeleton, UART transmit 12-17; UART receive, testbench against the reference m… 12-19; Timing closure, GDS check with the own extracto… 12-20; Submission package; FPGA run if a board is avai… 12-21; first pass dd-verilog 12-12; first pass dd-sequential 12-12; first pass dd-fsm 12-12; first pass dd-serial 12-17; kata k-shift-out 12-17; kata k-uart-tx 12-17; first pass dd-verification 12-19; first pass dd-asic-flow 12-19 |
 
 Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00 (prior), follow-through ×0.30 (7 days).
@@ -24,77 +26,56 @@ Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00
 
 ## Decisions
 
-- **asic-1** (since 11-21), asic short 1.5 h:
-  - a) move "Submission package; FPGA run if a board is avai…" from 12-21 to 12-23, where the forecast lands
-  - b) make "UART receive, testbench against the reference m…" want work (+) (frees 22.0 h)
-  - c) 30 more minutes a day from 11-22 to 12-21 (frees 15.0 h)
-  Answer in a day file: `answer asic-1 a`.
-- **mie315-1** (since 11-22), mie315 short 7.9 h:
-  - a) make "CACT page with the sweep reduced and the budget…" (cact) want work (+) (frees 2.8 h)
-  - b) 30 more minutes a day from 11-23 to 12-08 (frees 8.0 h)
-  Answer in a day file: `answer mie315-1 a`.
-- **bme445-1** (since 11-22), bme445 short 9.1 h:
-  - a) make "CACT page with the sweep reduced and the budget…" (cact) want work (+) (frees 2.8 h)
-  - b) 90 more minutes a day from 11-23 to 12-01 (frees 13.5 h)
-  Answer in a day file: `answer bme445-1 a`.
-- **mie301-1** (since 11-22), mie301 short 9.4 h:
-  - a) make "CACT page with the sweep reduced and the budget…" (cact) want work (+) (frees 2.8 h)
-  - b) 60 more minutes a day from 11-23 to 12-08 (frees 16.0 h)
-  Answer in a day file: `answer mie301-1 a`.
-- **putnam-1** (since 11-22), putnam short 15.8 h:
-  - a) make "CACT page with the sweep reduced and the budget…" (cact) want work (+) (frees 2.8 h)
-  - b) 90 more minutes a day from 11-23 to 12-07 (frees 22.5 h)
-  Answer in a day file: `answer putnam-1 a`.
-- **cact-1** (since 11-22), cact short 3.5 h:
-  - a) make "CACT page with the sweep reduced and the budget…" want work (+) (frees 2.8 h)
-  - b) 30 more minutes a day from 11-23 to 11-29 (frees 3.5 h)
-  Answer in a day file: `answer cact-1 a`.
-- **study-1** (since 11-22), study short 3.1 h:
-  - a) make "Notebook 0.15.0 on the iPad: the seven checks a…" want work (+) (frees 0.8 h)
-  - b) 30 more minutes a day from 11-23 to 12-07 (frees 7.5 h)
-  Answer in a day file: `answer study-1 a`.
+None open.
 
 ## Today and the next 6 days
 
-### Mon 11-30 · 240 min
-- 5 · plan · decide asic-1 (plan.md)
-- 5 · plan · decide mie315-1 (plan.md)
-- 5 · plan · decide bme445-1 (plan.md)
-- 5 · plan · decide mie301-1 (plan.md)
-- 5 · plan · decide putnam-1 (plan.md)
-- 5 · plan · decide cact-1 (plan.md)
-- 5 · plan · decide study-1 (plan.md)
+### Mon 11-30 · 300 min
 - 20 · drills · Today's drills (alg-polynomials is 10 days overdue)
-- 110 · putnam · first pass [[alg-polynomials]], part 1 of 3 · moved from 11-29
-- 110 · putnam · first pass [[alg-polynomials]], part 2 of 3 · moved from 11-29
+- 30 · putnam · settle the 2 open calls (Today lists them) · moved from 11-22
+- 90 · putnam · **Putnam timed, 90 min: 2008 A1 and B1, closed book**
+- 120 · bme445 · BME445 own part of the group presentation: read the prepared notes, one run-through aloud
+- 40 · mie312 · MIE312 lab: my conclusion and abstract, part 1 of 2
 
-### Tue 12-01 · 240 min
+### Tue 12-01 · 540 min
 - 20 · drills · Today's drills
+- 180 · putnam · **Putnam timed, 3 h in exam hours: 2005 A1, A2, B1, B2**
+- 60 · putnam · **Putnam settle 11-30 and 12-01 against Kedlaya's solutions: score each 0 to 10, one call line per problem (solutions in the packet: keep them folded until the block ends)**
 - 30 · bme445 · **BME445 group presentation**
-- 110 · putnam · first pass [[alg-polynomials]], part 3 of 3 · due 11-22
-- 80 · putnam · first pass [[nt-congruence]] · due 11-22
+- 95 · putnam · [[putnam-polynomials]] and its Try list (6 left), part 1 of 2
+- 95 · putnam · [[putnam-polynomials]] and its Try list (6 left), part 2 of 2
+- 30 · putnam · [[putnam-sums-limits]] and its Try list (6 left), part 1 of 3
+- 20 · mie312 · MIE312 lab: my conclusion and abstract, part 2 of 2 · due 11-30
+- 10 · mie342 · MIE342 lab: ask the labmate to cover it, one message · due 11-30
 
-### Wed 12-02 · 240 min
+### Wed 12-02 · 540 min
 - 20 · drills · Today's drills
-- 210 · putnam · **Putnam mock, two 90-minute sessions, then settle and score it**
+- 180 · putnam · **Putnam full mock, session A: 2011 A1 to A6**
+- 180 · putnam · **Putnam full mock, session B: 2011 B1 to B6**
+- 90 · putnam · **Putnam settle the mock: score, and for each miss name the move that would have cracked it**
+- 70 · putnam · [[putnam-sums-limits]] and its Try list (6 left), part 2 of 3
 
-### Thu 12-03 · 240 min
+### Thu 12-03 · 510 min
 - 20 · drills · Today's drills
-- 30 · putnam · settle the 2 open calls (Today lists them) · due 11-30
-- 90 · mie315 · MIE315 exit-interview prep: script aloud twice with a timer, discussion, rubric · due 11-23
-- 100 · bme445 · BME445 own part of the group presentation, with one run-through, part 1 of 3 · due 11-30
+- 180 · putnam · **Putnam timed, 3 h in exam hours: 2014 A1, A2 and 2017 A1, B1**
+- 100 · putnam · [[putnam-sums-limits]] and its Try list (6 left), part 3 of 3
+- 60 · putnam · **Putnam settle 12-03, then reread the Recognise lists of the four putnam topic docs**
+- 75 · mie301 · MIE301 problem set, design project and final report: write and submit from the prep, part 1 of 2
+- 75 · mie301 · MIE301 problem set, design project and final report: write and submit from the prep, part 2 of 2
 
-### Fri 12-04 · 240 min
+### Fri 12-04 · 110 min
 - 20 · drills · Today's drills
-- 20 · mie301 · MIE301 final report, part 1 of 7
-- 70 · bme445 · BME445 own part of the group presentation, with one run-through, part 2 of 3 · due 11-30
-- 70 · bme445 · BME445 own part of the group presentation, with one run-through, part 3 of 3 · due 11-30
-- 60 · putnam · Putnam: the passages linked from the half paper's misses · due 12-01
+- 90 · putnam · **Putnam taper: drills, one A1 warm-up from the Try lists, kit packed (pencils, ID, water), bed by 23:00**
 
 ### Sat 12-05 · 0 min
 
 ### Sun 12-06 · 300 min
 - 20 · drills · Today's drills
-- 95 · mie301 · MIE301 final report, part 2 of 7 · due 12-04
-- 95 · mie301 · MIE301 final report, part 3 of 7 · due 12-04
-- 90 · mie301 · MIE301 final report, part 4 of 7 · due 12-04
+- 80 · putnam · Putnam calls typed into calls.md with the date and settled against the published solutions, part 1 of 2
+- 45 · study · Notebook 0.15.0 on the iPad: the seven checks at the end of obsidian-notebook docs/stud… · due 11-20
+- 30 · study · Planner setup: confirm the ~…? estimates, the Hours table and the ready column; read no… · due 11-21
+- 5 · study · Weekday minutes to 30 on the iPad (Settings, Notebook, Study), so Today's drills match … · due 11-21
+- 45 · private
+- 30 · study · 0.15.1 iPad checks (end of threads/S16.md): a full Putnam problem from Today first, the… · due 11-25
+- 15 · cact · Confirm the May scan rate (0.66 Hz used, axis marked approximate) · due 11-29
+- 30 · cact · Contribution line on the page and on every post: condenser, instrumentation, test and a… · due 11-29
