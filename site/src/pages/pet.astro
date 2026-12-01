@@ -1,6 +1,6 @@
 ---
 // The touch demo from the BME445 talk (1 Dec 2026), as a page: a robot arm that feels touch
-// through its motors and one adaptive spiking neuron. Reachable by URL; not linked from the home page.
+// through its motors and one adaptive spiking neuron, drawn as the SO-101 itself (official URDF and meshes). Reachable by URL; not linked from the home page.
 // The model is the demo's own (gamejam/pet_demo/pet_demo.py); src/sims/pet/main.js runs it.
 import Base from '../layouts/Base.astro';
 ---
@@ -17,8 +17,9 @@ import Base from '../layouts/Base.astro';
     </div>
     <div class="sim-views">
       <figure class="sim-view">
-        <div class="sim-box sim-arm"><canvas data-role="arm" aria-label="The arm. Click and rub back and forth to pet it, click once to poke it, click and hold to hold it."></canvas></div>
+        <div class="sim-box sim-arm"><canvas data-role="arm3d" aria-hidden="true"></canvas><canvas data-role="arm" aria-label="The arm. Click and rub back and forth to pet it, click once to poke it, click and hold to hold it."></canvas></div>
         <figcaption>Click and rub = pet · click = poke · click and hold = hold</figcaption>
+        <p class="sim-credit">SO-101 model from <a href="https://github.com/TheRobotStudio/SO-ARM100">TheRobotStudio</a> (Apache-2.0)</p>
       </figure>
       <figure class="sim-view">
         <p class="sim-state" data-role="state" aria-live="polite">Listening</p>
@@ -36,11 +37,12 @@ import Base from '../layouts/Base.astro';
   /* The page's one variation: three trace colours, the same in the talk's slides. */
   .sim-pet { --pet-touch: #3d4b55; --pet-mem: #0089b0; --pet-thr: #c8861a; --pet-spk: #c2417e; --pet-metal: #c9c9c9; --pet-servo: #3a3a3a; }
   @media (prefers-color-scheme: dark) {
-    .sim-pet { --pet-touch: #a3a3a3; --pet-mem: #3bb4d8; --pet-thr: #e0a446; --pet-spk: #e46ea7; --pet-metal: #6b6b6b; --pet-servo: #1e1e1e; }
+    .sim-pet { --pet-touch: #a3a3a3; --pet-mem: #3bb4d8; --pet-thr: #e0a446; --pet-spk: #e46ea7; --pet-metal: #9a9a9a; --pet-servo: #2b2b2b; }
   }
   .sim-pet button { font: inherit; font-size: var(--small); color: var(--text); background: var(--bg); border: 1px solid var(--rule); border-radius: 0; padding: 0.25rem 0.6rem; cursor: pointer; }
   .sim-pet button:hover { border-color: var(--text); }
   .sim-pet .sim-arm { aspect-ratio: 1 / 1; touch-action: none; cursor: pointer; }
+  .sim-pet .sim-credit { font-size: var(--small); color: var(--muted); margin: 0; }
   .sim-pet .sim-state { font-size: var(--lede); color: var(--text); margin: 0 0 0.5rem; min-height: 1.5em; }
   .sim-pet .sim-legend { min-height: 0; margin: 0 0 0.2rem; }
   .sim-pet .sim-key:first-child { margin-left: 0; }

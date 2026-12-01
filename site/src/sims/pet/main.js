@@ -1,7 +1,12 @@
 // "Pet the arm": the touch demo from the BME445 talk, mounted on /pet/.
 // Ported from gamejam/pet_demo/touch_sim.html (same model as pet_demo.py: encoder deflection -> adaptive
 // leaky integrate-and-fire neuron). Input is press / no press only: click and rub back and forth = pet,
-// a quick click = poke, click and hold = hold.
+// a quick click = poke, click and hold = hold. The arm is the SO-101 itself in 3D (scene3d.js, the official
+// URDF and meshes); the flat 2.5D drawing below stays as the fallback when WebGL is unavailable.
+import { createArm } from './scene3d.js';
+import manifest from './so101.json';
+import binUrl from './so101.bin?url';
+
 export function mount(root) {
   root.querySelectorAll("button[disabled]").forEach((b) => (b.disabled = false));
 
@@ -217,11 +222,29 @@ function proj(r, z, panDeg) {
   const xv = x * Math.cos(YAW) + y * Math.sin(YAW), yv = -x * Math.sin(YAW) + y * Math.cos(YAW);
   return [view.cx + view.sc * xv, view.cy - view.sc * (z * Math.cos(PITCH) - yv * Math.sin(PITCH))];
 }
+// sim angles (degrees; lift from vertical, elbow and wrist relative, grip 0-100 %) -> URDF joint angles (radians).
+// Offsets from the URDF zero pose: upper arm 14 deg forward of vertical, forearm 74 deg on from it, gripper 5 deg on.
+const toUrdf = q => ({ shoulder_pan: rad(q.pan), shoulder_lift: rad(q.lift - 14), elbow_flex: rad(q.elbow - 74),
+  wrist_flex: rad(q.wflex - 5), wrist_roll: rad(q.wroll), gripper: rad(q.grip) });
+const glCv = $('[data-role="arm3d"]');
+let arm3d = null;
+const armColors = () => arm3d?.colors({ bg: css("--panel"), printed: css("--metal"), servo: css("--servo"), grid: css("--grid") });
+if (glCv) createArm(glCv, { manifest, binUrl }).then(a => { arm3d = a; fit2(); armColors(); root.classList.add("sim-3d"); })
+  .catch(() => { glCv.hidden = true; });
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => armColors());
 function drawArm() {
   const W = armCv.width, H = armCv.height, dpr = devicePixelRatio || 1;
   actx.clearRect(0, 0, W, H);
   view = { cx: W * 0.34, cy: H * 0.78, sc: Math.min(W, H) * 0.24 };
   const q = {}; for (const j of J) q[j] = S.q[j] + (j === "grip" ? 6 : VIS_GAIN) * S.defl[j];
+  if (arm3d) {
+    pts = { S0: true, gripC: arm3d.render(toUrdf(q)), gripAng: 0, q };
+    if (pointer.down && pointer.part) {
+      actx.strokeStyle = css("--spike"); actx.lineWidth = 2 * dpr; actx.beginPath();
+      actx.arc(pointer.x, pointer.y, 16 * dpr, 0, Math.PI * 2); actx.stroke();
+    }
+    return;
+  }
   const L1 = 1.15, L2 = 1.25, L3 = 0.5, LF = 0.62, BASEH = 0.42;
   // link chain in the arm plane (r forward, z up)
   const a1 = rad(q.lift), a2 = a1 + rad(q.elbow), a3 = a2 + rad(q.wflex);
@@ -308,8 +331,9 @@ function tipRZ(q) {
   const a1 = rad(q.lift), a2 = a1 + rad(q.elbow), a3 = a2 + rad(q.wflex), g = 0.5 + 0.62 * 0.55;
   return [1.15 * Math.sin(a1) + 1.25 * Math.sin(a2) + g * Math.sin(a3), 0.42 + 1.15 * Math.cos(a1) + 1.25 * Math.cos(a2) + g * Math.cos(a3)];
 }
-function tipScreen(q) { return proj(...tipRZ(q), q.pan); }
+function tipScreen(q) { return arm3d ? arm3d.tipScreen(toUrdf(q)) : proj(...tipRZ(q), q.pan); }
 function backDir(q) {                      // screen direction of "straight back and a little up" from the gripper
+  if (arm3d) return arm3d.backDir(toUrdf(q));
   const [r, z] = tipRZ(q), a = proj(r, z, q.pan), b = proj(r - 1, z + 0.35, q.pan), L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;
   return [(b[0] - a[0]) / L, (b[1] - a[1]) / L];
 }
@@ -503,7 +527,8 @@ function updatePanel() {
 
 // ---------------------------------------------------------------- sizing and main loop
 function fit2() { const d = devicePixelRatio || 1;
-  { const r = armCv.getBoundingClientRect(); armCv.width = Math.round(r.width * d); armCv.height = Math.round(r.height * d); }
+  { const r = armCv.getBoundingClientRect(); armCv.width = Math.round(r.width * d); armCv.height = Math.round(r.height * d);
+    arm3d?.resize(armCv.width, armCv.height); }
   for (const cv of [cSig, cNeu, cRas]) { const r = cv.getBoundingClientRect(); cv.width = Math.round(r.width * d); cv.height = Math.round(r.height * d); } }
 new ResizeObserver(fit2).observe(root); fit2();
 const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
