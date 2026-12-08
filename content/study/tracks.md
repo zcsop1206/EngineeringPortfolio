@@ -14,6 +14,7 @@ The `ready` column says what ready means, for the daily plan in `plan/` (the stu
 |---|---|---|---|---|---|
 | mie342 | 2026-11-18 | 3 | el | basics el-dc-analysis, el-equivalents, el-cap-ind, el-first-order; topics mie342-test2; bank mie342 | |
 | putnam | 2026-12-05 | 3 | nt comb an la gen | basics nt-*, alg-*, comb-*, pr-*, an-*, ineq-*, la-core, found-induction, gen-*; topics putnam-*; bank putnam | try putnam-polynomials putnam-sums-limits by 2026-12-03; taper 1; then try putnam-number-theory putnam-counting |
+| mie315 | 2026-12-15 | 3 | mat | basics sd-lca, sd-dfe; topics mie315-final; bank mie315 | learn sd-lca sd-dfe by 2026-12-14; try mie315-final by 2026-12-15; taper 1 |
 | asic | 2026-12-21 | 2 | dd | basics dd-*; katas k-* | learn dd-verilog dd-sequential dd-fsm by 2026-12-12; learn dd-serial by 2026-12-17; kata k-shift-out k-uart-tx by 2026-12-17; learn dd-verification dd-asic-flow by 2026-12-19 |
 | interviews | 2027-01-11 | 0 | th mc pd sp op el mat gen | basics th-*, mc-*, pd-*, sp-*, op-*, el-*, mat-*, am-*; cards card-* | |
 | exams | 2026-12-10 to 2026-12-22 | 0 | th | fluids basics (wave 2), once the MIE312 final date is known | |

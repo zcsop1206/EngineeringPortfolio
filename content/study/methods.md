@@ -115,3 +115,15 @@ The names a settle asks you to tick: which method you called, and which one the 
 | controlled-source-tau | [el-first-order](basics/el-first-order.md#^dependent-tau) |
 | energy-decay | [el-first-order](basics/el-first-order.md#^energy-decay) |
 | time-to-value | [el-first-order](basics/el-first-order.md#^time-to-value) |
+| functional-unit | [sd-lca](basics/sd-lca.md#^functional-unit) |
+| lca-matrix | [sd-lca](basics/sd-lca.md#^lca-matrix) |
+| eio | [sd-lca](basics/sd-lca.md#^eio-one-sector) |
+| characterization | [sd-lca](basics/sd-lca.md#^characterization) |
+| error-propagation | [sd-lca](basics/sd-lca.md#^error-propagation) |
+| foc-split | [sd-dfe](basics/sd-dfe.md#^focs) |
+| dfe-strategy | [sd-dfe](basics/sd-dfe.md#^strategies) |
+| dfe-flow-diagram | [sd-dfe](basics/sd-dfe.md#^flow-diagram) |
+| cascading | [sd-dfe](basics/sd-dfe.md#^cascading) |
+| carbon-pricing | [sd-dfe](basics/sd-dfe.md#^carbon-pricing) |
+| pss-design | [sd-dfe](basics/sd-dfe.md#^pss) |
+| greenwashing | [sd-dfe](basics/sd-dfe.md#^scopes) |

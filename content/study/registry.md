@@ -8,7 +8,7 @@ study: registry
 
 Every study doc, planned or written: its id, area, the basics it stands on, the anchors other docs may link to, and its wave. Writers link only to anchors listed here (or to a doc's top). A doc's own other anchors are its own business. Format: `obsidian-notebook/docs/study/FORMAT.md`.
 
-Wave 1 is written for the next deadlines (Putnam 2026-12-05, the ASIC entry 2026-12-21, the January application round); the four circuits basics and their topic were added 2026-11-18 for MIE342 test 2 and serve the course's final too. Wave 2 is scheduled in the timeline; wave 3 waits for a reason.
+Wave 1 is written for the next deadlines (Putnam 2026-12-05, the ASIC entry 2026-12-21, the January application round); the four circuits basics and their topic were added 2026-11-18 for MIE342 test 2 and serve the course's final too; the two sustainable-design basics (sd-*) and their topic were added 2026-12-08 for the MIE315 final, under the materials area for want of a closer one. Wave 2 is scheduled in the timeline; wave 3 waits for a reason.
 
 ## Basics, wave 1
 
@@ -65,6 +65,8 @@ Wave 1 is written for the next deadlines (Putnam 2026-12-05, the ASIC entry 2026
 | el-equivalents | Thevenin, Norton and superposition | el | el-dc-analysis | linearity superposition source-transform thevenin norton rth-zeroed rth-oc-sc rth-test-source dependent-only max-power |
 | el-cap-ind | Capacitors and inductors | el | el-dc-analysis | cap-law ind-law cap-integral ind-integral energy continuity dc-steady combine-c combine-l combine-ic trapped-energy |
 | el-first-order | RC and RL circuits | el | el-cap-ind el-equivalents | first-order-form tau natural step general-solution recipe zero-plus sequential dependent-tau energy-decay time-to-value |
+| sd-lca | Life cycle assessment by numbers | mat | | phases functional-unit fu-input boundary matrices lca-matrix chain trap-sign eio eio-series eio-one-sector eio-limits lcia characterization gwp-horizon error-propagation extrapolation uncertainty-tools |
+| sd-dfe | Design for the environment, energy quality and policy | mat | sd-lca | focs strategies stage-effects flow-diagram trap-bio energy-quality carnot cascading externality carbon-pricing offsets trap-additionality scopes pss pss-incentive triple |
 
 ## Topics, wave 1
 
@@ -75,6 +77,7 @@ Wave 1 is written for the next deadlines (Putnam 2026-12-05, the ASIC entry 2026
 | putnam-sums-limits | Sums, integrals and limits: first moves | an | an-limits-series an-integration ineq-convexity |
 | putnam-counting | Counting and probability: first moves | comb | comb-binomial comb-recurrences-gf pr-expectation comb-invariants |
 | mie342-test2 | MIE342 test 2: circuits | el | el-dc-analysis el-equivalents el-cap-ind el-first-order |
+| mie315-final | MIE315 final: sustainable design | mat | sd-lca sd-dfe |
 
 ## Katas, wave 1 (digital design, incremental)
 
