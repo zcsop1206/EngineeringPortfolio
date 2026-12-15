@@ -13,7 +13,7 @@ hook:
   label: Wrong turn
   text: v1 cut depth because a 0.48 mm bead seemed too wide to wiggle. Written as G-code directly, it places to about 0.01 mm.
 ---
-<video controls autoplay muted loop playsinline width="1280" height="720" style="display:block;width:100%" poster="/projects/openvinyl/openvinyl_v2_song_play.jpg" src="/projects/openvinyl/openvinyl_v2_song_play.mp4" aria-label="Take 30 of the printed song disc, filmed on a phone and muted. A hand lowers the printed arm onto the outer groove of the black printed disc, and the cartridge rides the spiral inward as the platter turns."></video>
+<video controls loop playsinline preload="metadata" width="1280" height="720" style="display:block;width:100%" poster="/projects/openvinyl/openvinyl_v2_song_play.jpg" src="/projects/openvinyl/openvinyl_v2_song_play.mp4" aria-label="Take 30 of the printed song disc, filmed on a phone, with the cartridge's own recording as the sound. A hand lowers the printed arm onto the outer groove of the black printed disc, and the cartridge rides the spiral inward as the platter turns."></video>
 
 OpenVinyl turns digital audio into groove geometry on records printed on a hobby FDM printer, played back on a turntable I designed with two collaborators. v1 worked, barely. I went back to first principles and reversed its central design decision. On November 22, 2026 the first v2 record played: a 7 inch test disc on a new turntable, tracked from the outer groove to the label. Two days later a printed song disc played start to finish.
 
@@ -74,7 +74,7 @@ The groove got narrower too. Up close the tip touched one bead wall, not both: i
 
 Spacing, wall layers and the tracking limit all changed between the two, so the table cannot say which one helped. The groove search below is for that.
 
-The clip at the top is take 30, on the turned mount below. It is muted. The song is not mine to publish.
+The clip at the top is take 30, on the turned mount below. Its sound is the cartridge's own recording of that play, synced to the picture.
 
 ## Landings
 
@@ -253,7 +253,7 @@ In the event the coupons were skipped. The turntable came first, and prints 2 to
 
 Where the case is going: a concept render of the briefcase build, from the CAD. Not built yet.
 
-<video controls autoplay muted loop playsinline width="1280" height="720" style="display:block;width:100%" src="/projects/openvinyl/openvinyl_concept_render.mp4" aria-label="A Blender render of the planned briefcase turntable on a desk under a lamp. The case opens, the arm lifts out and settles onto a printed disc, a close shot follows the stylus in the groove, and the case closes again."></video>
+<video controls loop playsinline preload="metadata" poster="/projects/openvinyl/openvinyl_concept_render.jpg" width="1280" height="720" style="display:block;width:100%" src="/projects/openvinyl/openvinyl_concept_render.mp4" aria-label="A Blender render of the planned briefcase turntable on a desk under a lamp. The case opens, the arm lifts out and settles onto a printed disc, a close shot follows the stylus in the groove, and the case closes again."></video>
 
 ## v1: what was built and played
 

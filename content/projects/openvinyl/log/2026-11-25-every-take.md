@@ -3,7 +3,7 @@ date: 2026-11-25
 title: Every take, and what each one ruled out
 type: test
 ---
-Thirty-three recordings on the spine turntable, November 22 to 25: the cartridge straight into an Arduino UNO's ADC at 9,615 samples/s, the platter on the servo at 39.8 to 39.9 RPM in every take. Takes 1 to 5 play the tone disc and can be heard below. Takes 6 to 33 play the song disc. They are not published, because the song is not mine.
+Thirty-three recordings on the spine turntable, November 22 to 25: the cartridge straight into an Arduino UNO's ADC at 9,615 samples/s, the platter on the servo at 39.8 to 39.9 RPM in every take. Takes 1 to 5 play the tone disc and can be heard below. Takes 6 to 33 play the song disc. Of those, only 21 s of take 30 is published, with its synced sound, as the clip at the top of the post.
 
 ## Root causes, in the order they were found
 

@@ -57,7 +57,7 @@ Input reaches the game through Windows SendInput as scancodes and relative mouse
 
 The first mapping was rate control: deflection from neutral set the turn speed, like a joystick. On a stiff arm it overshot, and any time the arm rested off centre the view kept turning. Aim is now relative: the crosshair moves by how far the joints move, not by where they are. Moving a joint across its whole calibrated range sends 6000 mouse counts in yaw and 2700 in pitch, about a full turn and a half turn at in-game sensitivity 3.
 
-<video controls autoplay muted loop playsinline width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_aim.mp4" aria-label="Both hands move the arm and the view on the monitor turns with it."></video>
+<video controls loop playsinline preload="metadata" poster="/projects/armcontroller/armcontroller_aim.jpg" width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_aim.mp4" aria-label="Both hands move the arm and the view on the monitor turns with it."></video>
 
 *Video 1. Aiming. The view follows the arm's motion, the way a mouse works.*
 
@@ -65,7 +65,7 @@ The first mapping was rate control: deflection from neutral set the turn speed, 
 
 The first recoil sent each joint a position target past where it stood. The STS3215 eases toward a position target, so a short kick ended before the servo built up force: in the hand it was barely there, at about 10 % load. The shoulder and elbow now run in PWM mode (operating mode 2) while the controller is active, so a kick is a commanded force rather than a target. Each shot is one 40 ms pulse with torque off in between, so my hand does the recovery, and pulses stack into a climb during a burst. The rifle fires a pulse every 0.10 s (600 rounds per minute) at a duty of 520 of 1000 on the first shot and 420 after; the pistol gives one pulse of 460 per click. The shoulder takes 80 % of the duty and the elbow all of it. A bench test showed that positive PWM lowers the reported position on both joints, so the direction bit is set from that. Position mode is restored on every exit, and at the next start if a crash left PWM behind.
 
-<video controls autoplay muted loop playsinline width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_recoil.mp4" aria-label="Over the shoulder: a burst down a corridor, then the kill notice in the top right corner of the screen."></video>
+<video controls loop playsinline preload="metadata" poster="/projects/armcontroller/armcontroller_recoil.jpg" width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_recoil.mp4" aria-label="Over the shoulder: a burst down a corridor, then the kill notice in the top right corner of the screen."></video>
 
 *Video 2. A burst and a kill. The burst runs from about 0.2 s to 3 s; the kill notice appears top right at 5 s.*
 
@@ -77,7 +77,7 @@ The first version returned whenever the arm was off centre, including while I he
 
 The joints then return together, the base in position mode with a torque limit of 180 and the shoulder and elbow in PWM with a duty of 90 plus 28 per degree of error, capped at 350. If any joint makes no progress for 0.1 s, or is pushed 0.4° back, all of them let go at once and wait 0.6 s, doubling up to 3 s per resisted try; moving the arm faster than 10°/s resets the wait. A joint within 1.5° of neutral counts as home and its torque goes off. A quick full squeeze of the gripper recentres on demand and taps the game's level-view key.
 
-<video controls autoplay muted loop playsinline width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_handsoff.mp4" aria-label="Explaining the arm with it in view: hands come off the arm and go back on, and the view on the monitor holds still."></video>
+<video controls loop playsinline preload="metadata" poster="/projects/armcontroller/armcontroller_handsoff.jpg" width="1280" height="720" style="display:block;width:100%" src="/projects/armcontroller/armcontroller_handsoff.mp4" aria-label="Explaining the arm with it in view: hands come off the arm and go back on, and the view on the monitor holds still."></video>
 
 *Video 3. Hands on and off while explaining the controls. With no hand on it the arm is left alone, and the view on screen does not move.*
 

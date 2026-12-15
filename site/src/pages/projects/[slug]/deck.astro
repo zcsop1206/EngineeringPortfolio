@@ -44,7 +44,7 @@ function visualHtml(src: string): string {
   if (!fs.existsSync(path.join(path.dirname(file), rel))) throw new Error(`${file}: no file "${src}" next to it.`);
   const href = url(`/projects/${project.id}/${rel.split('/').map(encodeURIComponent).join('/')}`);
   return kind === 'video'
-    ? `<video controls muted loop playsinline src="${href}"></video>`
+    ? `<video controls loop playsinline src="${href}"></video>`
     : `<img src="${href}" alt="">`;
 }
 const title = shortTitle(project);
@@ -106,7 +106,13 @@ const title = shortTitle(project);
             var on = v.getAttribute('data-beat') === b.getAttribute('data-shown');
             v.hidden = !on;
             v.querySelectorAll('video').forEach(function (m) {
-              if (on) { var p = m.play(); if (p && p.catch) p.catch(function () {}); } else m.pause();
+              // With sound once the viewer has clicked or pressed a key; a browser
+              // that refuses sound before that plays it muted, unmute on the control.
+              if (on) {
+                m.muted = false;
+                var p = m.play();
+                if (p && p.catch) p.catch(function () { m.muted = true; m.play().catch(function () {}); });
+              } else m.pause();
             });
           });
           sections.forEach(function (s) {
