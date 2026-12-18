@@ -1,23 +1,23 @@
 ---
 study: plan
 ---
-# Plan · 12-17
+# Plan · 12-18
 Written by a model for Adit (the laptop planner). Not Adit's words; only the box characters and the lines Adit adds are Adit's. Rewritten on every run: tick and write in the day files, never here.
 
 ## Status
 
 | deliverable | due | status | must left | start by | forecast | evidence |
 |---|---|---|---|---|---|---|
-| cact | 11-29 own | behind 3.5 h | 3.5 h | past | 12-20 | 0 of 4 lines ticked · 4 estimates unconfirmed · late: Confirm the May scan rate (0.66 Hz used, axis m… 11-29; Contribution line on the page and on every post… 11-29; CACT page with the sweep reduced and the budget… 11-29 · missed: Chiller flow sweep; it settles the 0.066 K/W water-side question, and nothing goes on the page until measured (11-24) |
-| putnam | 12-07 hard | behind 1.5 h | 1.5 h | past | 12-17 | 0 of 10 lines ticked · 1 estimate unconfirmed · late: Putnam calls typed into calls.md with the date … 12-07 · missed: Putnam timed, 90 min: 2008 A1 and B1, closed book (11-30); Putnam timed, 3 h in exam hours: 2005 A1, A2, B1, B2 (12-01); Putnam settle 11-30 and 12-01 against Kedlaya's solutions: score each 0 to 10, one call line per problem (solutions in the packet: keep them folded until the block ends) (12-01); Putnam full mock, session A: 2011 A1 to A6 (12-02); Putnam full mock, session B: 2011 B1 to B6 (12-02); Putnam settle the mock: score, and for each miss name the move that would have cracked it (12-02); Putnam timed, 3 h in exam hours: 2014 A1, A2 and 2017 A1, B1 (12-03); Putnam settle 12-03, then reread the Recognise lists of the four putnam topic docs (12-03); Putnam taper: drills, one A1 warm-up from the Try lists, kit packed (pencils, ID, water), bed by 23:00 (12-04) · hard work due by 12-07 does not fit |
-| study | 12-07 own | behind 3.1 h | 3.1 h | past | 12-21 | 0 of 6 lines ticked · 4 estimates unconfirmed · late: Notebook 0.15.0 on the iPad: the seven checks a… 11-20; Planner setup: confirm the ~…? estimates, the H… 11-21; Weekday minutes to 30 on the iPad (Settings, No… 11-21; 0.15.1 iPad checks (end of threads/S16.md): a f… 11-25; a private line 12-07; a private line 11-21 |
-| asic | 12-21 own | behind 21.9 h | 21.9 h | past | 01-10 | first pass 0/6 · katas 0/2 · late: first pass dd-verilog 12-12; first pass dd-sequential 12-12; first pass dd-fsm 12-12; first pass dd-serial 12-17; kata k-shift-out 12-17; kata k-uart-tx 12-17; first pass dd-verification 12-19; first pass dd-asic-flow 12-19 · missed: first pass dd-verilog by 12-12; first pass dd-sequential by 12-12; first pass dd-fsm by 12-12 |
+| cact | 11-29 own | behind 3.5 h | 3.5 h | past | 12-21 | 0 of 4 lines ticked · 4 estimates unconfirmed · late: Confirm the May scan rate (0.66 Hz used, axis m… 11-29; Contribution line on the page and on every post… 11-29; CACT page with the sweep reduced and the budget… 11-29 · missed: Chiller flow sweep; it settles the 0.066 K/W water-side question, and nothing goes on the page until measured (11-24) |
+| putnam | 12-07 hard | behind 1.5 h | 1.5 h | past | 12-18 | 0 of 10 lines ticked · 1 estimate unconfirmed · late: Putnam calls typed into calls.md with the date … 12-07 · missed: Putnam timed, 90 min: 2008 A1 and B1, closed book (11-30); Putnam timed, 3 h in exam hours: 2005 A1, A2, B1, B2 (12-01); Putnam settle 11-30 and 12-01 against Kedlaya's solutions: score each 0 to 10, one call line per problem (solutions in the packet: keep them folded until the block ends) (12-01); Putnam full mock, session A: 2011 A1 to A6 (12-02); Putnam full mock, session B: 2011 B1 to B6 (12-02); Putnam settle the mock: score, and for each miss name the move that would have cracked it (12-02); Putnam timed, 3 h in exam hours: 2014 A1, A2 and 2017 A1, B1 (12-03); Putnam settle 12-03, then reread the Recognise lists of the four putnam topic docs (12-03); Putnam taper: drills, one A1 warm-up from the Try lists, kit packed (pencils, ID, water), bed by 23:00 (12-04) · hard work due by 12-07 does not fit |
+| study | 12-07 own | behind 3.1 h | 3.1 h | past | 12-22 | 0 of 6 lines ticked · 4 estimates unconfirmed · late: Notebook 0.15.0 on the iPad: the seven checks a… 11-20; Planner setup: confirm the ~…? estimates, the H… 11-21; Weekday minutes to 30 on the iPad (Settings, No… 11-21; 0.15.1 iPad checks (end of threads/S16.md): a f… 11-25; a private line 12-07; a private line 11-21 |
+| asic | 12-21 own | behind 21.9 h | 21.9 h | past | 01-11 | first pass 0/6 · katas 0/2 · late: first pass dd-verilog 12-12; first pass dd-sequential 12-12; first pass dd-fsm 12-12; first pass dd-serial 12-17; kata k-shift-out 12-17; kata k-uart-tx 12-17; first pass dd-verification 12-19; first pass dd-asic-flow 12-19 · missed: first pass dd-verilog by 12-12; first pass dd-sequential by 12-12; first pass dd-fsm by 12-12; first pass dd-serial by 12-17 |
 
 Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00 (prior), follow-through ×0.33 (6 days).
 
 ## Yesterday
 
-12-16: planned 450 min, done 0 (plan 0/30, drills 0/20, putnam 0/90, study 0/110, private 0/45, cact 0/155); nothing logged, 450 min re-spread
+12-17: planned 450 min, done 0 (plan 0/30, drills 0/20, putnam 0/90, study 0/110, private 0/45, cact 0/155); nothing logged, 450 min re-spread
 
 ## Decisions
 
@@ -49,41 +49,41 @@ Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00
 
 ## Today and the next 6 days
 
-### Thu 12-17 · 420 min
+### Fri 12-18 · 420 min
 - 5 · plan · decide mie315-2 (plan.md)
 - 5 · plan · decide mie301-2 (plan.md)
 - 5 · plan · decide asic-2 (plan.md)
 - 5 · plan · decide cact-2 (plan.md)
 - 5 · plan · decide study-2 (plan.md)
 - 5 · plan · decide putnam-2 (plan.md)
-- 20 · drills · Today's drills (alg-polynomials is 27 days overdue)
-- 90 · putnam · Putnam calls typed into calls.md with the date and settled against the published solutions · moved from 12-16
-- 45 · study · Notebook 0.15.0 on the iPad: the seven checks at the end of obsidian-notebook docs/stud… · moved from 12-16
-- 30 · study · Planner setup: confirm the ~…? estimates, the Hours table and the ready column; read no… · moved from 12-16
-- 5 · study · Weekday minutes to 30 on the iPad (Settings, Notebook, Study), so Today's drills match … · moved from 12-16
+- 20 · drills · Today's drills (alg-polynomials is 28 days overdue)
+- 90 · putnam · Putnam calls typed into calls.md with the date and settled against the published solutions · moved from 12-17
+- 45 · study · Notebook 0.15.0 on the iPad: the seven checks at the end of obsidian-notebook docs/stud… · moved from 12-17
+- 30 · study · Planner setup: confirm the ~…? estimates, the Hours table and the ready column; read no… · moved from 12-17
+- 5 · study · Weekday minutes to 30 on the iPad (Settings, Notebook, Study), so Today's drills match … · moved from 12-17
 - 45 · private
-- 30 · study · 0.15.1 iPad checks (end of threads/S16.md): a full Putnam problem from Today first, the… · moved from 12-16
-- 15 · cact · Confirm the May scan rate (0.66 Hz used, axis marked approximate) · moved from 12-16
-- 30 · cact · Contribution line on the page and on every post: condenser, instrumentation, test and a… · moved from 12-16
-- 110 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 1 of 2 · moved from 12-16
+- 30 · study · 0.15.1 iPad checks (end of threads/S16.md): a full Putnam problem from Today first, the… · moved from 12-17
+- 15 · cact · Confirm the May scan rate (0.66 Hz used, axis marked approximate) · moved from 12-17
+- 30 · cact · Contribution line on the page and on every post: condenser, instrumentation, test and a… · moved from 12-17
+- 110 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 1 of 2 · moved from 12-17
 
-### Fri 12-18 · 420 min
-- 20 · drills · Today's drills
+### Sat 12-19 · 420 min
+- 30 · drills · Today's drills
 - 55 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 2 of 2 · due 11-29
 - 90 · private
 - 30 · private
 - 90 · asic · first pass [[dd-verilog]], part 1 of 2 · due 12-12
 - 85 · asic · first pass [[dd-verilog]], part 2 of 2 · due 12-12
-- 50 · asic · first pass [[dd-sequential]], part 1 of 3 · due 12-12
+- 40 · asic · first pass [[dd-sequential]], part 1 of 3 · due 12-12
 
-### Sat 12-19 · 420 min
-- 30 · drills · Today's drills
-- 80 · asic · first pass [[dd-sequential]], part 2 of 3 · due 12-12
-- 80 · asic · first pass [[dd-sequential]], part 3 of 3 · due 12-12
+### Sun 12-20 · 420 min
+- 20 · drills · Today's drills
+- 85 · asic · first pass [[dd-sequential]], part 2 of 3 · due 12-12
+- 85 · asic · first pass [[dd-sequential]], part 3 of 3 · due 12-12
 - 110 · asic · first pass [[dd-fsm]], part 1 of 2 · due 12-12
 - 105 · asic · first pass [[dd-fsm]], part 2 of 2 · due 12-12
 
-### Sun 12-20 · 420 min
+### Mon 12-21 · 420 min
 - 20 · drills · Today's drills
 - 120 · asic · first pass [[dd-serial]], part 1 of 2 · due 12-17
 - 120 · asic · first pass [[dd-serial]], part 2 of 2 · due 12-17
@@ -91,14 +91,14 @@ Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00
 - 45 · asic · kata [[k-uart-tx]] · due 12-17
 - 70 · asic · first pass [[dd-verification]], part 1 of 2 · due 12-19
 
-### Mon 12-21 · 420 min
+### Tue 12-22 · 420 min
 - 20 · drills · Today's drills
 - 110 · asic · first pass [[dd-verification]], part 2 of 2 · due 12-19
 - 105 · asic · first pass [[dd-asic-flow]], part 1 of 2 · due 12-19
 - 100 · asic · first pass [[dd-asic-flow]], part 2 of 2 · due 12-19
 
-### Tue 12-22 · 420 min
+### Wed 12-23 · 240 min
 - 20 · drills · Today's drills
 
-### Wed 12-23 · 240 min
+### Thu 12-24 · 240 min
 - 20 · drills · Today's drills
