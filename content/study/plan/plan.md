@@ -1,22 +1,22 @@
 ---
 study: plan
 ---
-# Plan · 12-25
+# Plan · 12-26
 Written by a model for Adit (the laptop planner). Not Adit's words; only the box characters and the lines Adit adds are Adit's. Rewritten on every run: tick and write in the day files, never here.
 
 ## Status
 
 | deliverable | due | status | must left | start by | forecast | evidence |
 |---|---|---|---|---|---|---|
-| cact | 11-29 own | behind 3.5 h | 3.5 h | past | 12-31 | 0 of 4 lines ticked · 4 estimates unconfirmed · late: Confirm the May scan rate (0.66 Hz used, axis m… 11-29; Contribution line on the page and on every post… 11-29; CACT page with the sweep reduced and the budget… 11-29 · missed: Chiller flow sweep; it settles the 0.066 K/W water-side question, and nothing goes on the page until measured (11-24) |
+| cact | 11-29 own | behind 3.5 h | 3.5 h | past | 01-01 | 0 of 4 lines ticked · 4 estimates unconfirmed · late: Confirm the May scan rate (0.66 Hz used, axis m… 11-29; Contribution line on the page and on every post… 11-29; CACT page with the sweep reduced and the budget… 11-29 · missed: Chiller flow sweep; it settles the 0.066 K/W water-side question, and nothing goes on the page until measured (11-24) |
 | putnam | 12-07 hard | behind 1.5 h | 1.5 h | past | 12-26 | 0 of 10 lines ticked · 1 estimate unconfirmed · late: Putnam calls typed into calls.md with the date … 12-07 · missed: Putnam timed, 90 min: 2008 A1 and B1, closed book (11-30); Putnam timed, 3 h in exam hours: 2005 A1, A2, B1, B2 (12-01); Putnam settle 11-30 and 12-01 against Kedlaya's solutions: score each 0 to 10, one call line per problem (solutions in the packet: keep them folded until the block ends) (12-01); Putnam full mock, session A: 2011 A1 to A6 (12-02); Putnam full mock, session B: 2011 B1 to B6 (12-02); Putnam settle the mock: score, and for each miss name the move that would have cracked it (12-02); Putnam timed, 3 h in exam hours: 2014 A1, A2 and 2017 A1, B1 (12-03); Putnam settle 12-03, then reread the Recognise lists of the four putnam topic docs (12-03); Putnam taper: drills, one A1 warm-up from the Try lists, kit packed (pencils, ID, water), bed by 23:00 (12-04) · hard work due by 12-07 does not fit |
-| study | 12-07 own | behind 3.1 h | 3.1 h | past | 01-02 | 0 of 6 lines ticked · 4 estimates unconfirmed · late: Notebook 0.15.0 on the iPad: the seven checks a… 11-20; Planner setup: confirm the ~…? estimates, the H… 11-21; Weekday minutes to 30 on the iPad (Settings, No… 11-21; 0.15.1 iPad checks (end of threads/S16.md): a f… 11-25; a private line 12-07; a private line 11-21 |
+| study | 12-07 own | behind 3.1 h | 3.1 h | past | 01-03 | 0 of 6 lines ticked · 4 estimates unconfirmed · late: Notebook 0.15.0 on the iPad: the seven checks a… 11-20; Planner setup: confirm the ~…? estimates, the H… 11-21; Weekday minutes to 30 on the iPad (Settings, No… 11-21; 0.15.1 iPad checks (end of threads/S16.md): a f… 11-25; a private line 12-07; a private line 11-21 |
 
 Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00 (prior), follow-through ×0.33 (6 days).
 
 ## Yesterday
 
-12-24: planned 265 min, done 0 (plan 0/30, drills 0/20, putnam 0/90, study 0/80, private 0/45); nothing logged, 265 min re-spread
+12-25: planned 265 min, done 0 (plan 0/30, drills 0/20, putnam 0/90, study 0/80, private 0/45); nothing logged, 265 min re-spread
 
 ## Decisions
 
@@ -48,31 +48,29 @@ Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00
 
 ## Today and the next 6 days
 
-### Fri 12-25 · 240 min
+### Sat 12-26 · 360 min
 - 5 · plan · decide mie315-2 (plan.md)
 - 5 · plan · decide mie301-2 (plan.md)
 - 5 · plan · decide asic-2 (plan.md)
 - 5 · plan · decide cact-2 (plan.md)
 - 5 · plan · decide study-2 (plan.md)
 - 5 · plan · decide putnam-2 (plan.md)
-- 20 · drills · Today's drills (alg-polynomials is 35 days overdue)
-- 90 · putnam · Putnam calls typed into calls.md with the date and settled against the published solutions · moved from 12-24
-- 45 · study · Notebook 0.15.0 on the iPad: the seven checks at the end of obsidian-notebook docs/stud… · moved from 12-24
-- 30 · study · Planner setup: confirm the ~…? estimates, the Hours table and the ready column; read no… · moved from 12-24
-- 5 · study · Weekday minutes to 30 on the iPad (Settings, Notebook, Study), so Today's drills match … · moved from 12-24
+- 30 · drills · Today's drills (alg-polynomials is 36 days overdue)
+- 90 · putnam · Putnam calls typed into calls.md with the date and settled against the published solutions · moved from 12-25
+- 45 · study · Notebook 0.15.0 on the iPad: the seven checks at the end of obsidian-notebook docs/stud… · moved from 12-25
+- 30 · study · Planner setup: confirm the ~…? estimates, the Hours table and the ready column; read no… · moved from 12-25
+- 5 · study · Weekday minutes to 30 on the iPad (Settings, Notebook, Study), so Today's drills match … · moved from 12-25
 - 45 · private
-
-### Sat 12-26 · 360 min
-- 30 · drills · Today's drills
-- 30 · study · 0.15.1 iPad checks (end of threads/S16.md): a full Putnam problem from Today first, the… · due 11-25
-- 15 · cact · Confirm the May scan rate (0.66 Hz used, axis marked approximate) · due 11-29
-- 30 · cact · Contribution line on the page and on every post: condenser, instrumentation, test and a… · due 11-29
-- 85 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 1 of 2 · due 11-29
-- 80 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 2 of 2 · due 11-29
-- 90 · private
+- 30 · study · 0.15.1 iPad checks (end of threads/S16.md): a full Putnam problem from Today first, the… · moved from 12-22
+- 15 · cact · Confirm the May scan rate (0.66 Hz used, axis marked approximate) · moved from 12-22
+- 30 · cact · Contribution line on the page and on every post: condenser, instrumentation, test and a… · moved from 12-22
+- 40 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 1 of 3 · moved from 12-22
 
 ### Sun 12-27 · 300 min
 - 20 · drills · Today's drills
+- 65 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 2 of 3 · due 11-29
+- 60 · cact · CACT page with the sweep reduced and the budget in W/cm2 and cm2 K/W, part 3 of 3 · due 11-29
+- 90 · private
 - 30 · private
 
 ### Mon 12-28 · 240 min
@@ -85,4 +83,7 @@ Pace: first passes ×2.63 (1 samples), problems ×0.88 (1 samples), katas ×1.00
 - 20 · drills · Today's drills
 
 ### Thu 12-31 · 240 min
+- 20 · drills · Today's drills
+
+### Fri 01-01 · 240 min
 - 20 · drills · Today's drills
